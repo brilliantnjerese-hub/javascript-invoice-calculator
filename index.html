@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="invoice">
+    <div class="top">••• &nbsp; JAVASCRIPT BUSINESS INVOICE CALCULATOR</div>
+
+    <h3>PRODUCT INVOICE</h3>
+
+    <label>Product name</label>
+    <input id="name">
+
+    <label>Unit price</label>
+    <input id="price" type="number">
+
+    <label>Quantity</label>
+    <input id="qty" type="number">
+
+    <button onclick="calculate()">CALCULATE</button>
+
+    <hr>
+
+    <p>Subtotal <span>KSh <b id="sub">_____</b></span></p>
+    <p>Tax <span>KSh <b id="tax">_____</b></span></p>
+    <p>Total <span>KSh <b id="total">_____</b></span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
